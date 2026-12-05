@@ -1,0 +1,259 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://ahrefs.com/pricing
+sources:
+- https://ahrefs.com/pricing
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T141238
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: tiered-subscription
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+published: true
+note: Main Ahrefs plans page; API/MCP access included within subscription tiers. Annual billing saves
+  'up to 17%'.
+plan_count: 14
+currency: USD
+plans:
+- name: Lite
+  price_text: $ 129 / mo
+  price: 129
+  currency: USD
+  period: month
+  unit: plan
+  included_quota: 5 non-verified, unlimited verified projects; 6 months of historical data; 750 tracked
+    keywords; 150 checks on AI prompts; 100,000 crawl credits; API and MCP access; 1,000 credits per user;
+    1 user included
+  overage: Add 2 more users at $40/mo each
+- name: Standard
+  price_text: $ 249 / mo
+  price: 249
+  currency: USD
+  period: month
+  unit: plan
+  included_quota: 20 non-verified, unlimited verified projects; 2 years of historical data; 2,000 tracked
+    keywords; 300 checks on AI prompts; 500,000 crawl credits; API and MCP access; Unlimited credits per
+    user; 1 user included
+  overage: Add 5 more users at $60/mo each
+- name: Advanced
+  price_text: $ 449 / mo
+  price: 449
+  currency: USD
+  period: month
+  unit: plan
+  included_quota: 50 non-verified, unlimited verified projects; 5 years of historical data; 5,000 tracked
+    keywords; 600 checks on AI prompts; 1,500,000 crawl credits; Unlimited credits per user; 1 user included
+  overage: Add 10 more users at $80/mo each
+- name: Enterprise
+  price_text: $ 1,499 / mo
+  price: 1499
+  currency: USD
+  period: month
+  unit: plan
+  included_quota: Uncapped API access, custom API endpoints, SSO, unlimited historical data; Annual commitment
+    required
+  overage: $100/mo per user for additional users
+- name: Starter
+  price_text: $ 29 / mo
+  price: 29
+  currency: USD
+  period: month
+  unit: plan
+  included_quota: See what people search and spy on competitors.
+- name: Ahrefs Free
+  price_text: Free
+  period: month
+  unit: plan
+  included_quota: free limited access to Site Explorer & Site Audit
+- name: Brand Radar AI
+  price_text: from $199/mo
+  price: 199
+  currency: USD
+  period: month
+  unit: plan
+  included_quota: Research any brand across 514 million+ organic prompts
+- name: Custom prompt package - Basic
+  price_text: $50/mo
+  price: 50
+  currency: USD
+  period: month
+  unit: package
+  included_quota: +2,500 checks/mo
+  overage: Overage $0.020/check billed monthly
+- name: Custom prompt package - Growth
+  price_text: $100/mo
+  price: 100
+  currency: USD
+  period: month
+  unit: package
+  included_quota: +7,000 checks/mo
+  overage: Overage $0.015/check billed monthly
+- name: Custom prompt package - Scale
+  price_text: $250/mo
+  price: 250
+  currency: USD
+  period: month
+  unit: package
+  included_quota: +25,000 checks/mo
+  overage: Overage $0.010/check billed monthly
+- name: Content Kit add-on
+  price_text: From $99/mo
+  price: 99
+  currency: USD
+  period: month
+  unit: add-on
+  included_quota: AI Content Helper, AI Content Grader, AI Content Inventory
+- name: Report Builder add-on
+  price_text: $99/mo
+  price: 99
+  currency: USD
+  period: month
+  unit: add-on
+  included_quota: 50 reports, 500 total widgets, Scheduling
+- name: Project Boost Pro
+  price_text: $20/mo per project
+  price: 20
+  currency: USD
+  period: month
+  unit: project
+  included_quota: Auto-submit to IndexNow, Ask AI in Site Audit, always-on site audit 10 pages per minute,
+    instant recrawl, AI detection 1,000 URLs per crawl
+- name: Project Boost Max
+  price_text: $200/mo per project
+  price: 200
+  currency: USD
+  period: month
+  unit: project
+  included_quota: Patches, IndexNow, Batch AI in Site Audit, unlimited AI detection URLs, always-on audit
+    30 pages per minute
+rate_limit_statements:
+- Max rows per request 100 250 500 Unlimited
+- Ahrefs Connect API integration units /mo 200,000 800,000 2M 4M, Custom
+- Always-on site audit, 10 pages per minute
+- Always-on site audit, 30 pages per minute
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - hybrid
+  - subscription
+  units:
+  - object
+  plans:
+  - name: Lite
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Standard
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Advanced
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Enterprise
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Starter
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Ahrefs Free
+    access: other
+    model: unstated
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Brand Radar AI
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Custom prompt package - Basic
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Custom prompt package - Growth
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Custom prompt package - Scale
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Content Kit add-on
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Report Builder add-on
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Project Boost Pro
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - object
+    periods:
+    - month
+  - name: Project Boost Max
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - object
+    periods:
+    - month
